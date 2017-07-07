@@ -1,3 +1,3 @@
 Welcome to the WindowsSIPp wiki!  
-![baidu](http://yealink.com)  
+![yealinkvc](https://www.yealinkvc.com/static/img/login_background.e9eef42.jpg)  
 [http://yealink.com](yealink)  
